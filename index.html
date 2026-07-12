@@ -95,7 +95,7 @@
   .qa p{font-size:1.15rem;}
   /* ===== 手機與平板適配 ===== */
   @media (max-width:820px){
-    .slide{padding:28px 20px 92px;}
+    .slide{padding:28px 20px 64px;}
     h1{font-size:1.9rem;}
     h2{font-size:1.45rem; margin-bottom:14px;}
     h3{font-size:1.12rem;}
@@ -116,10 +116,12 @@
     .flow{flex-direction:column; gap:4px; margin:16px 0;}
     .flow .arrow{transform:rotate(90deg); font-size:1.3rem;}
     .flow .step{width:100%; padding:12px 16px; font-size:1.02rem;}
-    .footerbar{height:56px; padding:0 12px;}
+    .footerbar{height:46px; padding:0 10px; background:var(--paper);}
     .footerbar .title{display:none;}
-    .navbtns{width:100%; justify-content:space-between;}
-    .navbtns button{padding:10px 20px; font-size:.95rem;}
+    .blabel{display:none;}
+    .navbtns{width:100%; justify-content:space-between; gap:8px;}
+    .navbtns button{padding:5px 22px; font-size:1.05rem; line-height:1.2; white-space:nowrap; border-radius:8px;}
+    #counter{min-width:auto; font-size:.9rem;}
     .qa p{font-size:1rem;}
   }
   @media print{
@@ -658,9 +660,9 @@
 <div class="footerbar">
   <span class="title">林口社大講師教學工作坊｜AI 助教實戰應用</span>
   <div class="navbtns">
-    <button onclick="go(-1)">← 上一頁</button>
+    <button onclick="go(-1)">←<span class="blabel"> 上一頁</span></button>
     <span id="counter"></span>
-    <button onclick="go(1)">下一頁 →</button>
+    <button onclick="go(1)"><span class="blabel">下一頁 </span>→</button>
   </div>
 </div>
 
